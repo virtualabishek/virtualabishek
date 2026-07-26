@@ -10,7 +10,7 @@
 [![X (Twitter)](https://img.shields.io/badge/-@virtualabishek-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/virtualabishek)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abishekneupane)
 
-I love C and everything that comes from it: Computers, Coding, Console, CLI, Curiosity, Commitment, Consistency, Coffee, Chocolate, Chess, Cats... and when all else fails - Ctrl + C.
+I love C and everything that comes from it: Computers, Coding, Console, CLI, Cybersecurity, Cloud Computing, Configs, Crashes, Commands, Curiosity, Commitment, Consistency, Challenge, Continuous Learning, Coffee, Chocolate, Chess, Cats, Cricket, Clouds
 
 </div>
 
